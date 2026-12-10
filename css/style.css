@@ -258,3 +258,10 @@
 
 
    
+
+/* ---------- phone fixes ---------- */
+@media (max-width: 768px) {
+  iframe { max-width: 100% !important; height: 260px; }
+  .container { max-width: 100% !important; }
+  h1 { font-size: clamp(30px, 9vw, 56px) !important; }
+}
